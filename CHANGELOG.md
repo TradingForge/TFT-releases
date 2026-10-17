@@ -2,6 +2,44 @@
 
 All notable changes to TradingForge Terminal, newest first.
 
+## 1.1.5 - 2026-10-17
+
+### What's new
+
+- Hyperliquid accounts now get live quotes, chart bars and the full instrument list.
+- Binance Spot shows order sizes as plain numbers instead of scientific notation, and reconnects quickly after a dropped connection.
+- Connection failures on Binance, Binance Spot, MT5 and cTrader appear as short, clear Journal messages, including why a Binance Spot account stream timed out.
+- The Journal follows its own minimum log level instead of showing every low-level message.
+- Startup is faster because saved accounts connect in parallel, and Market Watch and the Trade grid load without freezing the window.
+- Cancelling a pending login now works reliably, and account sessions shut down cleanly.
+- Scripts correctly detect when a tracked order has been closed.
+
+## 1.1.4 - 2026-10-14
+
+### What's new
+
+- Clarify unavailable Pro update access
+- Keep unpacked Pro updates private
+- Separate Pro release metadata
+- Add private Pro update delivery
+- test(mt5): close-by rows keep their real volume (Q6); MT4-only lots/comments not compared
+- test(mt5): MT5 vs MT4 callback-parity suite, spec, solutions
+- fix(runtime): a running EA re-reads Orders on Connect; detach on removal
+- fix(ctrader): login reconcile is silent (rule A1), tests follow
+- docs(protocol): rule A1 (silent login reconcile) and doc/connector inconsistencies go to the user
+- fix(mt5): history per closing deal, whole-second times, pending price 130, silent login
+- Add private Pro update Worker
+- test(mt5): MT5 vs MT4 callback-parity suite - work in progress
+- docs(mt5): document the MT5 connector
+- fix(mt5): a position closed in full is a close, not a modify to 0 lots
+- fix(mt5): report the close-by opposite as MT4 does
+- feat(mt5): MT5 connector on mtapi mt5api (external plugin) + login test
+- Document TFT Pro multi-account access
+- feat(binance-spot): park Native SL/TP (decision N-9) - Internally only
+- test(binance-spot): decision N-9 - Native SL/TP parked, Internally only
+- test(binance-spot): fix test defects W2a/R isolation, E1/E7 inputs, G history multiplicity
+- README  edited
+
 ## 1.1.3 - 2026-10-06
 
 ### What's new

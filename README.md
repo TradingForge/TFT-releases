@@ -34,16 +34,17 @@ Your source is compiled by TFT. The MQL4 standard-library runtime is implemented
 
 ```text
 ┌────────────────────────┐                                     ┌── MT4 accounts          [AVAILABLE]
-│ MQL4 EA  [AVAILABLE]   │──┐                                  ├── Binance Futures       [AVAILABLE]
-└────────────────────────┘  │                                  ├── cTrader               [AVAILABLE]
-                            │                                  ├── Binance Spot          [IN DEVELOPMENT]
-┌────────────────────────┐  │    ┌──────────────────────────┐  ├── OKX                   [IN DEVELOPMENT]
+│ MQL4 EA  [AVAILABLE]   │──┐                                  ├── MT5 accounts          [AVAILABLE]
+└────────────────────────┘  │                                  ├── Binance Futures       [AVAILABLE]
+                            │                                  ├── Binance Spot          [AVAILABLE]
+┌────────────────────────┐  │    ┌──────────────────────────┐  ├── cTrader               [AVAILABLE]
 │ MQL5 EA    [ROADMAP]   │──┼──> │  TradingForge Terminal   │──┤
-└────────────────────────┘  │    │  Extensible backends     │  ├── Interactive Brokers   [IN DEVELOPMENT]
-                            │    └──────────────────────────┘  ├── Hyperliquid           [IN DEVELOPMENT]
-┌────────────────────────┐  │                                  ├── FIX-protocol brokers  [ROADMAP]
-│ Custom Script [ROADMAP]│──┘                                  ├── Proprietary APIs      [ROADMAP]
-└────────────────────────┘                                     ├── DEX / DeFi            [ROADMAP]
+└────────────────────────┘  │    │  Extensible backends     │  ├── OKX                   [IN DEVELOPMENT]
+                            │    └──────────────────────────┘  ├── Interactive Brokers   [IN DEVELOPMENT]
+┌────────────────────────┐  │                                  ├── Hyperliquid           [IN DEVELOPMENT]
+│ Custom Script [ROADMAP]│──┘                                  ├── FIX-protocol brokers  [ROADMAP]
+└────────────────────────┘                                     ├── Proprietary APIs      [ROADMAP]
+                                                               ├── DEX / DeFi            [ROADMAP]
                                                                └── Custom backends       [ROADMAP]
 ```
 
