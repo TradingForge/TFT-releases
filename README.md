@@ -39,9 +39,9 @@ Your source is compiled by TFT. The MQL4 standard-library runtime is implemented
                             │                                  ├── MT5 accounts          [COMING SOON]
 ┌────────────────────────┐  │    ┌──────────────────────────┐  ├── Binance Spot          [COMING SOON]
 │ MQL5 EA    [ROADMAP]   │──┼──> │  TradingForge Terminal   │──┤
-└────────────────────────┘  │    │  Extensible backends     │  ├── OKX                   [IN DEVELOPMENT]
-                            │    └──────────────────────────┘  ├── Interactive Brokers   [IN DEVELOPMENT]
-┌────────────────────────┐  │                                  ├── Hyperliquid           [IN DEVELOPMENT]
+└────────────────────────┘  │    │  Extensible backends     │  ├── OKX                   [COMING SOON]
+                            │    └──────────────────────────┘  ├── Interactive Brokers   [COMING SOON]
+┌────────────────────────┐  │                                  ├── Hyperliquid           [COMING SOON]
 │ Custom Script [ROADMAP]│──┘                                  ├── FIX-protocol brokers  [ROADMAP]
 └────────────────────────┘                                     ├── Proprietary APIs      [ROADMAP]
                                                                ├── DEX / DeFi            [ROADMAP]
