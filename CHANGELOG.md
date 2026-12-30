@@ -2,6 +2,29 @@
 
 All notable changes to TradingForge Terminal, newest first.
 
+## 1.1.8 - 2026-12-30
+
+### What's new
+
+- The application and its installers are now digitally signed, so Windows can verify the publisher.
+- No other changes to the terminal in this version.
+
+## 1.1.7 - 2026-10-27
+
+### What's new
+
+- Market Watch fits its columns faster, and the Symbols dialog scrolls more smoothly, when you have many symbols.
+- Title-bar buttons now respond only to the left mouse button.
+- Platform icons in grids are now the same size as in the Navigator.
+
+## 1.1.6 - 2026-10-25
+
+### What's new
+
+- Refreshed interface with a new theme, main window, dockable panels and assorted visual polish.
+- All dialogs, including the New Order and Modify Order tickets, have a new look.
+- The terminal remembers your theme between sessions, the same way it remembers the Auto Trading setting.
+
 ## 1.1.5 - 2026-10-17
 
 ### What's new

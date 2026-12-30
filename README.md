@@ -34,10 +34,10 @@ Your source is compiled by TFT. The MQL4 standard-library runtime is implemented
 
 ```text
 ┌────────────────────────┐                                     ┌── MT4 accounts          [AVAILABLE]
-│ MQL4 EA  [AVAILABLE]   │──┐                                  ├── MT5 accounts          [AVAILABLE]
-└────────────────────────┘  │                                  ├── Binance Futures       [AVAILABLE]
-                            │                                  ├── Binance Spot          [AVAILABLE]
-┌────────────────────────┐  │    ┌──────────────────────────┐  ├── cTrader               [AVAILABLE]
+│ MQL4 EA  [AVAILABLE]   │──┐                                  ├── Binance Futures       [AVAILABLE]
+└────────────────────────┘  │                                  ├── cTrader               [AVAILABLE]
+                            │                                  ├── MT5 accounts          [COMING SOON]
+┌────────────────────────┐  │    ┌──────────────────────────┐  ├── Binance Spot          [COMING SOON]
 │ MQL5 EA    [ROADMAP]   │──┼──> │  TradingForge Terminal   │──┤
 └────────────────────────┘  │    │  Extensible backends     │  ├── OKX                   [IN DEVELOPMENT]
                             │    └──────────────────────────┘  ├── Interactive Brokers   [IN DEVELOPMENT]
@@ -93,7 +93,7 @@ Setup installs the .NET 10 Desktop Runtime automatically if it is missing. TFT c
 
 The current installer is not yet code-signed, so Windows may display a blue **Windows protected your PC** warning. Select **More info → Run anyway** to continue. Code signing is planned.
 
-### Multi-account version — TFT Pro
+### Multi-account version
 
 Run multiple accounts and MQL4 Expert Advisors simultaneously across MT4, Binance Futures, and cTrader — with more platforms to come.
 
